@@ -12,7 +12,7 @@ _Check your Essential Eight. Plan your move to ASD Essentials._
 [![CodeQL](https://github.com/AzwadBhuiyan/eight-to-essentials/actions/workflows/codeql.yml/badge.svg)](https://github.com/AzwadBhuiyan/eight-to-essentials/actions/workflows/codeql.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
-Built by **[Azwad Bhuiyan](https://www.linkedin.com/in/azwad-bhuiyan)**, Master of Computing (Cyber Security) student, Curtin University, Perth.
+Built by **[Azwad Bhuiyan](https://www.linkedin.com/in/azwad-bhuiyan)**, Master of Computing (Cyber Security), Curtin University, Perth.
 
 > Self-assessment. Not an official ASD assessment, audit or certification. Not legal, compliance or insurance advice. Not affiliated with or endorsed by ASD or the ACSC.
 
@@ -112,10 +112,6 @@ Eight to Essentials is an educational self-assessment and planning aid. It is no
 
 The app summarises and paraphrases material published by ASD on [cyber.gov.au](https://www.cyber.gov.au), including the [Essential Eight maturity model](https://www.cyber.gov.au/publication/essential-eight-maturity-model) and the [ASD Essentials](https://www.cyber.gov.au/publication/essentials-for-enterprise-it) series. That material is © Commonwealth of Australia and is used under the [Creative Commons Attribution 4.0 International licence](https://creativecommons.org/licenses/by/4.0/). It is not relicensed under MIT. The Commonwealth Coat of Arms and the ASD logo are not used in this project.
 
-## What I learned
-
-> **To be written by Azwad.** This section is intentionally left for the author to write in their own words.
-
 ## Roadmap
 
 - **v1.1:** an ASD Essentials priority phase 1 check (Governance and culture, Visibility and response, Boundary services and Identity services), rating actions per domain as ASD's Assessment process guide describes.
@@ -125,7 +121,7 @@ See [CHANGELOG.md](CHANGELOG.md) for released versions.
 
 ## Author and licence
 
-Created by **Azwad Bhuiyan**, Master of Computing (Cyber Security) student at Curtin University, Perth, Western Australia.
+Created by **Azwad Bhuiyan**, Master of Computing (Cyber Security), Curtin University, Perth, Western Australia.
 
 - LinkedIn: [linkedin.com/in/azwad-bhuiyan](https://www.linkedin.com/in/azwad-bhuiyan)
 - GitHub: [@AzwadBhuiyan](https://github.com/AzwadBhuiyan)

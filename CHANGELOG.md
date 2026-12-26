@@ -4,6 +4,10 @@ All notable changes to this project are recorded here. The format follows [Keep 
 
 ## [Unreleased]
 
+### Security
+
+- Updated build and test tools with known vulnerabilities, among them Vite, cross-spawn, parse5 and semver. None of them is part of the published site.
+
 ## [1.0.0] - 2026-10-22
 
 First public release.

@@ -6,7 +6,7 @@
  */
 export const author = {
   name: 'Azwad Bhuiyan',
-  title: 'Master of Computing (Cyber Security) student, Curtin University',
+  title: 'Master of Computing (Cyber Security), Curtin University',
   location: 'Perth, Western Australia',
   githubUsername: 'AzwadBhuiyan',
   linkedInUrl: 'https://www.linkedin.com/in/azwad-bhuiyan',
